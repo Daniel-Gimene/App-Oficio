@@ -1,0 +1,9 @@
+streamlit
+PyMySQL
+pandas==3.0.5
+plotly==7.0.0
+reportlab==5.0.1
+bcrypt==5.0.0
+cryptography==50.0.1
+python-dotenv==1.2.3
+mysql-connector-python>=9.0,<10
